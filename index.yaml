@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  hero:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-02-03T17:05:36.454741085Z"
+    description: A Helm chart for Kubernetes
+    digest: 64b45d976ff1d2e4e6f6b93d36f08fbc69f88f6c3afcc3d4a2b5cc8f6872083d
+    name: hero
+    type: application
+    urls:
+    - hero-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-02-03T17:05:36.452954557Z"
